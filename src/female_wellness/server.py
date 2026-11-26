@@ -25,6 +25,8 @@ try:
 except ImportError:
     from mcp.server.fastmcp import FastMCP  # type: ignore[no-redef]
 
+import utils.transport
+import utils.session
 logger = get_logger("server")
 
 
